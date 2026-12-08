@@ -8,6 +8,7 @@ A collection of my LeetCode solutions written in C++, covering Data Structures a
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sanskar7105/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/Sanskar7105/leetcode/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/Sanskar7105/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Sanskar7105/leetcode/tree/master/0283-move-zeroes) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Sanskar7105/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Sanskar7105/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -34,6 +35,7 @@ A collection of my LeetCode solutions written in C++, covering Data Structures a
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/Sanskar7105/leetcode/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/Sanskar7105/leetcode/tree/master/0268-missing-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Sanskar7105/leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Sanskar7105/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1486-xor-operation-in-an-array](https://github.com/Sanskar7105/leetcode/tree/master/1486-xor-operation-in-an-array) |
@@ -57,6 +59,7 @@ A collection of my LeetCode solutions written in C++, covering Data Structures a
 ## Hash Table
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Sanskar7105/leetcode/tree/master/0268-missing-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Sanskar7105/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/Sanskar7105/leetcode/tree/master/1512-number-of-good-pairs) |
 ## Counting
@@ -66,6 +69,7 @@ A collection of my LeetCode solutions written in C++, covering Data Structures a
 ## Sorting
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Sanskar7105/leetcode/tree/master/0268-missing-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Sanskar7105/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
 |  |
@@ -78,9 +82,14 @@ A collection of my LeetCode solutions written in C++, covering Data Structures a
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Sanskar7105/leetcode/tree/master/0268-missing-number) |
 | [1486-xor-operation-in-an-array](https://github.com/Sanskar7105/leetcode/tree/master/1486-xor-operation-in-an-array) |
 ## Prefix Sum
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/Sanskar7105/leetcode/tree/master/1480-running-sum-of-1d-array) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Sanskar7105/leetcode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
