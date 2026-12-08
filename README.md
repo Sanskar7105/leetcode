@@ -7,6 +7,7 @@ A collection of my LeetCode solutions written in C++, covering Data Structures a
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sanskar7105/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0169-majority-element](https://github.com/Sanskar7105/leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Sanskar7105/leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Sanskar7105/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Sanskar7105/leetcode/tree/master/0283-move-zeroes) |
@@ -59,16 +60,19 @@ A collection of my LeetCode solutions written in C++, covering Data Structures a
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Sanskar7105/leetcode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Sanskar7105/leetcode/tree/master/0268-missing-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Sanskar7105/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/Sanskar7105/leetcode/tree/master/1512-number-of-good-pairs) |
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Sanskar7105/leetcode/tree/master/0169-majority-element) |
 | [1512-number-of-good-pairs](https://github.com/Sanskar7105/leetcode/tree/master/1512-number-of-good-pairs) |
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Sanskar7105/leetcode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Sanskar7105/leetcode/tree/master/0268-missing-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Sanskar7105/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
@@ -92,4 +96,12 @@ A collection of my LeetCode solutions written in C++, covering Data Structures a
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Sanskar7105/leetcode/tree/master/0268-missing-number) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Sanskar7105/leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Sanskar7105/leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
