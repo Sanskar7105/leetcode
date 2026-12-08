@@ -6,6 +6,7 @@ A collection of my LeetCode solutions written in C++, covering Data Structures a
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Sanskar7105/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/Sanskar7105/leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Sanskar7105/leetcode/tree/master/0283-move-zeroes) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Sanskar7105/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -41,6 +42,7 @@ A collection of my LeetCode solutions written in C++, covering Data Structures a
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Sanskar7105/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/Sanskar7105/leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Sanskar7105/leetcode/tree/master/0283-move-zeroes) |
 ## String
